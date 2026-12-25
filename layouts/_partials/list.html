@@ -1,0 +1,5 @@
+<ul class="topics">
+  {{ range . }}
+  <li><a href="{{ .RelPermalink }}">{{ .Title }}</a><p>{{ .Description }}</p></li>
+  {{ end }}
+</ul>

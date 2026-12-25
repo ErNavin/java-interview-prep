@@ -1,0 +1,5 @@
+{{ define "main" }}
+<h1>Prepare for your Java interview</h1>
+<p class="lead">{{ site.Params.description }}</p>
+{{ with site.GetPage "/topics" }}{{ partial "list.html" .Pages.ByWeight }}{{ end }}
+{{ end }}

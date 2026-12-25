@@ -1,0 +1,9 @@
+baseURL = "/"
+title = "Java Interview Prep"
+disableKinds = ["taxonomy", "term"]
+
+[params]
+  description = "Short answers, runnable code and common follow-up questions."
+
+[markup.highlight]
+  noClasses = false
